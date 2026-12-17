@@ -32,8 +32,10 @@ To develop a C program using the static storage class in a function with a param
   Repeat Step 6 for all function calls.
 ### Step 8:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/2366efe2-73d5-4680-8939-daa2acae5a7d" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/7ed65138-1a0c-4c7b-b4ce-de5924b10b2f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -78,8 +80,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the result.
 ### Step 11:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/e52e4e67-0c92-492b-a654-c0dd502e855b" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/2b5afdad-564f-4f5a-a580-653a5b5cb982" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -122,8 +126,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   - **Step 9.2:** If employee salary equals `high`, print employee number, name, and salary.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/041cd717-af25-4792-b635-fcacb0578bc5" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/e57ac655-1a32-448f-bafa-5a0684358dc3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,8 +171,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the calculated age (years, months, and days) in the `main` function.
 ### Step 9:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (108)" src="https://github.com/user-attachments/assets/c543e23d-bd3a-4428-be5f-65fb0e0d40b1" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (108)" src="https://github.com/user-attachments/assets/90d8bd99-5fab-4d7c-9eb0-2c93bf4dc7b5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -201,8 +209,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Access and print the same value using the pointer `ptr` in character format.
 ### Step 10:
   Stop
-# Program:
-# Output:
+# Program:<img width="1920" height="1080" alt="Screenshot (109)" src="https://github.com/user-attachments/assets/12e312d5-2059-489b-9b9c-c3963481ba75" />
+
+# Output:<img width="1920" height="1080" alt="Screenshot (109)" src="https://github.com/user-attachments/assets/17a536f8-0f69-487a-8bfc-5ad27686cf90" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
